@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dynamic Travel Agency Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body class="admin-body">
+    <header class="hero-shell hero-shell-compact">
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark">D</span>
+          <div>
+            <h1>Dynamic Travel Agency Ltd.</h1>
+            <p>Kampala, Uganda</p>
+          </div>
+        </div>
+        <div class="topbar-links">
+          <a href="/" class="nav-link">Website</a>
+          <a href="/#contact" class="nav-link">Contact</a>
+          <a href="/admin" class="button button-secondary">Admin</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="admin-shell">
+      <section class="admin-header admin-header-intro">
+        <div>
+          <p class="eyebrow">Admin dashboard</p>
+          <h1>Services and inquiries</h1>
+          <p class="admin-copy">
+            Manage homepage services, service images, and incoming customer requests from one place.
+          </p>
+        </div>
+        <a href="/" class="button button-secondary">Back to website</a>
+      </section>
+
+      <section class="admin-grid">
+        <form id="admin-login-form" class="form-card admin-panel">
+          <p class="eyebrow">Admin login</p>
+          <h3>Sign in to manage the app</h3>
+
+          <label>
+            Username
+            <input type="text" id="admin-username" placeholder="Admin username" required />
+          </label>
+
+          <label>
+            Password
+            <input type="password" id="admin-password" placeholder="Admin password" required />
+          </label>
+
+          <div class="admin-actions">
+            <button type="submit" class="button">Login</button>
+            <button type="button" id="admin-logout" class="button button-secondary">Logout</button>
+          </div>
+        </form>
+
+        <section class="form-card admin-panel">
+          <p class="eyebrow">Service management</p>
+          <h3>Add or edit a service</h3>
+
+          <form id="service-form">
+            <input type="hidden" id="service-id" />
+
+            <label>
+              Service title
+              <input type="text" id="service-title" placeholder="Airport Pickup" required />
+            </label>
+
+            <label>
+              Category
+              <input type="text" id="service-category" placeholder="Transport" required />
+            </label>
+
+            <label>
+              Description
+              <textarea id="service-description" rows="4" placeholder="Describe the service" required></textarea>
+            </label>
+
+            <label>
+              Service image
+              <input type="file" id="service-image" accept="image/*" />
+            </label>
+
+            <div id="service-image-preview" class="upload-preview upload-preview-empty">
+              No image selected
+            </div>
+
+            <label class="checkbox-row">
+              <input type="checkbox" id="service-featured" />
+              <span>Feature this service on top</span>
+            </label>
+
+            <div class="admin-actions">
+              <button type="submit" class="button">Save Service</button>
+              <button type="button" id="service-reset" class="button button-secondary">Clear Form</button>
+            </div>
+          </form>
+        </section>
+      </section>
+
+      <section id="admin-status" class="form-status"></section>
+
+      <section class="admin-panel-group">
+        <section class="admin-panel">
+          <div class="section-heading admin-section-head">
+            <div>
+              <p class="eyebrow">Services</p>
+              <h3>Current service list</h3>
+            </div>
+            <button id="refresh-services" class="button button-secondary">Refresh</button>
+          </div>
+          <section id="admin-services-list" class="inquiry-list"></section>
+        </section>
+
+        <section class="admin-panel">
+          <div class="section-heading admin-section-head">
+            <div>
+              <p class="eyebrow">Inquiries</p>
+              <h3>Customer submissions</h3>
+            </div>
+            <button id="refresh-inquiries" class="button button-secondary">Refresh</button>
+          </div>
+          <section id="inquiry-list" class="inquiry-list"></section>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Dynamic Travel Agency Ltd. admin workspace.</p>
+      <div class="footer-links">
+        <a href="/">Public website</a>
+        <a href="/#services">Services section</a>
+        <a href="/#contact">Contact section</a>
+      </div>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

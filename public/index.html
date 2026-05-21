@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dynamic Travel Agency Ltd.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="hero-shell">
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark">D</span>
+          <div>
+            <h1>Dynamic Travel Agency Ltd.</h1>
+            <p>Kampala, Uganda</p>
+          </div>
+        </div>
+        <div class="topbar-links">
+          <a href="#services" class="nav-link nav-link-active">Services</a>
+          <a href="#contact" class="nav-link">Contact</a>
+          <a href="/admin" class="button button-secondary">Admin</a>
+        </div>
+      </nav>
+
+      <section class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Travel, relocation, and registration support</p>
+          <h2>Professional travel services for visitors, families, and organizations in Uganda.</h2>
+          <p class="hero-text">
+            Dynamic Travel Agency Ltd. helps clients with airport pickup, vehicle rental, furnished apartments,
+            tourism guidance, wedding registration, and company or NGO registration from one dependable team.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="button">Start Your Request</a>
+            <a href="#services" class="button button-secondary">View Services</a>
+          </div>
+
+          <div class="trust-strip">
+            <span>Airport transfers</span>
+            <span>Apartment support</span>
+            <span>Business registration</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <article class="hero-card hero-card-large">
+            <p class="eyebrow">Client promise</p>
+            <h3>Fast coordination, local knowledge, and practical support from arrival to settlement.</h3>
+          </article>
+          <article class="hero-card">
+            <strong>24/7</strong>
+            <span>Inquiry response support</span>
+          </article>
+          <article class="hero-card">
+            <strong>7+</strong>
+            <span>Core services for travel and registration</span>
+          </article>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section intro-band">
+        <div>
+          <p class="eyebrow">Why clients choose us</p>
+          <h3>One agency for movement, accommodation, and paperwork.</h3>
+        </div>
+        <div class="feature-points">
+          <article>
+            <h4>Reliable local coordination</h4>
+            <p>We support airport arrivals, transport planning, and day-to-day movement in Kampala and beyond.</p>
+          </article>
+          <article>
+            <h4>Helpful business support</h4>
+            <p>We assist with company and NGO registration workflows alongside travel and accommodation needs.</p>
+          </article>
+          <article>
+            <h4>Comfortable client experience</h4>
+            <p>Visitors can secure apartments, rentals, and guidance from one business instead of many providers.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow">Featured services</p>
+            <h3>Travel and support solutions built for real client needs</h3>
+          </div>
+          <p class="section-copy">
+            Upload service images from the admin dashboard and they will appear here automatically.
+          </p>
+        </div>
+        <div id="services-list" class="service-grid"></div>
+      </section>
+
+      <section class="section process-band">
+        <div class="process-copy">
+          <p class="eyebrow">How it works</p>
+          <h3>Simple steps from inquiry to service delivery.</h3>
+        </div>
+        <div class="process-grid">
+          <article class="process-step">
+            <span>01</span>
+            <h4>Send your request</h4>
+            <p>Tell us your service need, dates, location, and any special arrangement.</p>
+          </article>
+          <article class="process-step">
+            <span>02</span>
+            <h4>Receive guidance</h4>
+            <p>Our team reviews your inquiry and recommends the right transport, accommodation, or registration path.</p>
+          </article>
+          <article class="process-step">
+            <span>03</span>
+            <h4>Move with confidence</h4>
+            <p>We coordinate the service and keep the process organized until your request is completed.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-layout" id="contact">
+        <div class="contact-card">
+          <p class="eyebrow">Contact details</p>
+          <h3>Reach Dynamic Travel Agency Ltd.</h3>
+          <ul class="contact-list">
+            <li><strong>Phone:</strong> +256 781 755 816</li>
+            <li><strong>Email:</strong> dynamictravelagency@gmail.com</li>
+            <li><strong>Location:</strong> Kampala, Uganda</li>
+            <li><strong>Coverage:</strong> Transport, tourism, furnished apartments, registration, design</li>
+          </ul>
+          <div class="contact-note">
+            <p>Need airport pickup or urgent accommodation support?</p>
+            <div class="contact-actions">
+              <a href="tel:+256781755816" class="button">Call Now</a>
+              <a href="https://wa.me/256781755816" class="button button-secondary">WhatsApp</a>
+            </div>
+            <p class="contact-phone">Direct line: +256 781 755 816</p>
+          </div>
+        </div>
+
+        <form id="inquiry-form" class="form-card">
+          <p class="eyebrow">Inquiry form</p>
+          <h3>Tell us what you need</h3>
+
+          <label>
+            Full name
+            <input type="text" name="fullName" placeholder="Your full name" required />
+          </label>
+
+          <label>
+            Phone number
+            <input type="text" name="phone" placeholder="+256..." required />
+          </label>
+
+          <label>
+            Email address
+            <input type="email" name="email" placeholder="you@example.com" />
+          </label>
+
+          <label>
+            Service interest
+            <select name="serviceInterest" required>
+              <option value="">Select a service</option>
+              <option>Airport Pickup</option>
+              <option>Vehicle Rental</option>
+              <option>Tourism Guard</option>
+              <option>Wedding Registration</option>
+              <option>Company and NGO Registration</option>
+              <option>Full Furnished Apartments</option>
+              <option>Graphic Design</option>
+            </select>
+          </label>
+
+          <label>
+            Travel or event date
+            <input type="text" name="travelDate" placeholder="Example: 10 April 2026" />
+          </label>
+
+          <label>
+            Message
+            <textarea
+              name="message"
+              rows="5"
+              placeholder="Share what service you need, dates, location, and any special request."
+              required
+            ></textarea>
+          </label>
+
+          <button type="submit" class="button">Submit Inquiry</button>
+          <p id="form-status" class="form-status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Dynamic Travel Agency Ltd. powered by Node.js, Express, and MongoDB.</p>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a href="/admin">Open admin dashboard</a>
+      </div>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
